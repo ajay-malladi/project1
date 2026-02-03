@@ -1,0 +1,9 @@
+*.tar
+*.tar.gz
+node_modules/
+.env
+.env.local
+.next/ 
+.next 
+dist/ 
+build/ 
